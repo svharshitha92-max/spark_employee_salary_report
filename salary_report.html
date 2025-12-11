@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Salary Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .report-section {
+            margin: 30px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #fafafa;
+        }
+        h2 {
+            color: #555;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        .summary-card {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .card {
+            background-color: #e9ecef;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+            min-width: 200px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #007bff;
+        }
+        .card .value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Employee Salary Report</h1>
+        
+        <div class="summary-card">
+            <div class="card">
+                <h3>Total Employees</h3>
+                <div class="value">10</div>
+            </div>
+            <div class="card">
+                <h3>Average Salary</h3>
+                <div class="value">₹63,200</div>
+            </div>
+            <div class="card">
+                <h3>High Earners (> ₹50,000)</h3>
+                <div class="value">9</div>
+            </div>
+        </div>
+        
+        <div class="report-section">
+            <h2>All Employees</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Employee ID</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>John Smith</td>
+                        <td>Engineering</td>
+                        <td>₹75,000</td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td>Jane Doe</td>
+                        <td>Engineering</td>
+                        <td>₹80,000</td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>Robert Johnson</td>
+                        <td>Marketing</td>
+                        <td>₹55,000</td>
+                    </tr>
+                    <tr>
+                        <td>104</td>
+                        <td>Emily Williams</td>
+                        <td>Marketing</td>
+                        <td>₹52,000</td>
+                    </tr>
+                    <tr>
+                        <td>105</td>
+                        <td>Michael Brown</td>
+                        <td>Sales</td>
+                        <td>₹60,000</td>
+                    </tr>
+                    <tr>
+                        <td>106</td>
+                        <td>Jennifer Davis</td>
+                        <td>Sales</td>
+                        <td>₹65,000</td>
+                    </tr>
+                    <tr>
+                        <td>107</td>
+                        <td>David Miller</td>
+                        <td>HR</td>
+                        <td>₹50,000</td>
+                    </tr>
+                    <tr>
+                        <td>108</td>
+                        <td>Sarah Wilson</td>
+                        <td>HR</td>
+                        <td>₹53,000</td>
+                    </tr>
+                    <tr>
+                        <td>109</td>
+                        <td>James Taylor</td>
+                        <td>Finance</td>
+                        <td>₹70,000</td>
+                    </tr>
+                    <tr>
+                        <td>110</td>
+                        <td>Lisa Anderson</td>
+                        <td>Finance</td>
+                        <td>₹72,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="report-section">
+            <h2>Highest Salary by Department</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Department</th>
+                        <th>Maximum Salary</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Engineering</td>
+                        <td>₹80,000</td>
+                    </tr>
+                    <tr>
+                        <td>Finance</td>
+                        <td>₹72,000</td>
+                    </tr>
+                    <tr>
+                        <td>HR</td>
+                        <td>₹53,000</td>
+                    </tr>
+                    <tr>
+                        <td>Marketing</td>
+                        <td>₹55,000</td>
+                    </tr>
+                    <tr>
+                        <td>Sales</td>
+                        <td>₹65,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="report-section">
+            <h2>Employees Earning > ₹50,000</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Employee ID</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>John Smith</td>
+                        <td>Engineering</td>
+                        <td>₹75,000</td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td>Jane Doe</td>
+                        <td>Engineering</td>
+                        <td>₹80,000</td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>Robert Johnson</td>
+                        <td>Marketing</td>
+                        <td>₹55,000</td>
+                    </tr>
+                    <tr>
+                        <td>104</td>
+                        <td>Emily Williams</td>
+                        <td>Marketing</td>
+                        <td>₹52,000</td>
+                    </tr>
+                    <tr>
+                        <td>105</td>
+                        <td>Michael Brown</td>
+                        <td>Sales</td>
+                        <td>₹60,000</td>
+                    </tr>
+                    <tr>
+                        <td>106</td>
+                        <td>Jennifer Davis</td>
+                        <td>Sales</td>
+                        <td>₹65,000</td>
+                    </tr>
+                    <tr>
+                        <td>108</td>
+                        <td>Sarah Wilson</td>
+                        <td>HR</td>
+                        <td>₹53,000</td>
+                    </tr>
+                    <tr>
+                        <td>109</td>
+                        <td>James Taylor</td>
+                        <td>Finance</td>
+                        <td>₹70,000</td>
+                    </tr>
+                    <tr>
+                        <td>110</td>
+                        <td>Lisa Anderson</td>
+                        <td>Finance</td>
+                        <td>₹72,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
